@@ -1,0 +1,23 @@
+{
+  "name": "cordova-plugin-kotlin-check",
+  "version": "0.1.0",
+  "description": "Minimal Cordova plugin to verify Kotlin support in OutSystems native mobile apps.",
+  "cordova": {
+    "id": "cordova-plugin-kotlin-check",
+    "platforms": [
+      "android"
+    ]
+  },
+  "keywords": [
+    "cordova",
+    "outsystems",
+    "kotlin",
+    "android"
+  ],
+  "license": "MIT",
+  "files": [
+    "plugin.xml",
+    "www",
+    "src"
+  ]
+}
